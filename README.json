@@ -19,7 +19,7 @@
             "open_issues": 130,
             "owner": "discordjs",
             "repo": "discord.js",
-            "stars": 26835,
+            "stars": 26838,
             "topics": [
               "bot",
               "discord",
@@ -50,7 +50,7 @@
             "open_issues": 193,
             "owner": "Rapptz",
             "repo": "discord.py",
-            "stars": 16214,
+            "stars": 16215,
             "topics": [
               "bot",
               "discord",
@@ -79,7 +79,7 @@
             "open_issues": 234,
             "owner": "bwmarrin",
             "repo": "discordgo",
-            "stars": 5996,
+            "stars": 5997,
             "topics": [
               "discord",
               "discord-api",
@@ -106,7 +106,7 @@
             "open_issues": 51,
             "owner": "serenity-rs",
             "repo": "serenity",
-            "stars": 5665,
+            "stars": 5668,
             "topics": [
               "discord",
               "discord-api",
@@ -132,7 +132,7 @@
             "open_issues": 81,
             "owner": "discord-jda",
             "repo": "JDA",
-            "stars": 4693,
+            "stars": 4694,
             "topics": [
               "api",
               "api-wrapper",
@@ -515,7 +515,7 @@
             "open_issues": 7,
             "owner": "barthofu",
             "repo": "tscord",
-            "stars": 318,
+            "stars": 319,
             "topics": [
               "discord",
               "discord-bot",
@@ -574,7 +574,7 @@
             "open_issues": 105,
             "owner": "Aliucord",
             "repo": "Aliucord",
-            "stars": 4948,
+            "stars": 4947,
             "topics": [
               "android",
               "discord",
@@ -683,7 +683,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:43:26.172Z",
+    "last_updated": "2026-11-28T22:14:24.884Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕹 A curated list of awesome things on Discord.",
@@ -695,7 +695,7 @@
       "open_issues": 40,
       "owner": "jacc",
       "repo": "awesome-discord",
-      "stars": 540,
+      "stars": 539,
       "topics": [
         "addon",
         "awesome",
