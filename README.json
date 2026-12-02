@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-30T19:02:40Z",
-            "open_issues": 132,
+            "open_issues": 134,
             "owner": "discordjs",
             "repo": "discord.js",
-            "stars": 26837,
+            "stars": 26841,
             "topics": [
               "bot",
               "discord",
@@ -50,7 +50,7 @@
             "open_issues": 194,
             "owner": "Rapptz",
             "repo": "discord.py",
-            "stars": 16215,
+            "stars": 16220,
             "topics": [
               "bot",
               "discord",
@@ -79,7 +79,7 @@
             "open_issues": 234,
             "owner": "bwmarrin",
             "repo": "discordgo",
-            "stars": 5997,
+            "stars": 5999,
             "topics": [
               "discord",
               "discord-api",
@@ -103,10 +103,10 @@
             "language": "Rust",
             "license": "ISC",
             "last_commit": "2026-11-29T19:54:40Z",
-            "open_issues": 47,
+            "open_issues": 48,
             "owner": "serenity-rs",
             "repo": "serenity",
-            "stars": 5671,
+            "stars": 5674,
             "topics": [
               "discord",
               "discord-api",
@@ -129,7 +129,7 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-10-23T19:15:26Z",
-            "open_issues": 82,
+            "open_issues": 83,
             "owner": "discord-jda",
             "repo": "JDA",
             "stars": 4693,
@@ -571,7 +571,7 @@
             "language": "Kotlin",
             "license": "OSL-3.0",
             "last_commit": "2026-12-01T00:26:24Z",
-            "open_issues": 105,
+            "open_issues": 104,
             "owner": "Aliucord",
             "repo": "Aliucord",
             "stars": 4948,
@@ -683,7 +683,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:04:56.992Z",
+    "last_updated": "2026-12-02T13:14:44.671Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕹 A curated list of awesome things on Discord.",
@@ -695,7 +695,7 @@
       "open_issues": 43,
       "owner": "jacc",
       "repo": "awesome-discord",
-      "stars": 540,
+      "stars": 543,
       "topics": [
         "addon",
         "awesome",
